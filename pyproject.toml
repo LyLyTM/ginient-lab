@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ginient-lab"
+version = "0.1.0"
+description = "Exact small-system simulation of Gini-Uniformity entanglement: Schmidt spectrum census, majorization/LOCC, PPT and linear-entropy bounds, tripartite residual vs tangle"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["ginient_lab"]
